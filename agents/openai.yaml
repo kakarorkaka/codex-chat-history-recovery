@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Chat Recovery"
+  short_description: "Restore hidden Codex chats after provider switches"
+  default_prompt: "Use $codex-chat-history-recovery to diagnose and restore Codex chats hidden after switching providers."
